@@ -11,7 +11,10 @@ You **SHOULD NOT** just download and run any script you find on the Internet, wi
 * Follow Duolingo's instruction to obtain your personal data, which turns out to be a single 'duolingo.zip'.
 * Unzip the file to find the 'decks.csv' file, save it to your preferred folder, e.g. c:\temp\duolingo
 * Save the Powershell script Get-Deck.ps1 to the same folder above
-* Open PowerShell (
+* Open PowerShell (Press the 'Windows' key, type PowerShell, <Enter>)
+* Go to the above folder (# cd c:\temp\duolingo)
+* Run the script
+.\Get-Deck.ps1
 
 ## Remarks
 * This sure also works on Mac, as you can install PowerShell6/7 on macOS
