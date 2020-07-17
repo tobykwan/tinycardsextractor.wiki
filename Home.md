@@ -14,10 +14,14 @@ You **SHOULD NOT** just download and run any script you find on the Internet, wi
 * Open PowerShell (Press the 'Windows' key, type PowerShell, <Enter>)
 * Go to the above folder (# cd c:\temp\duolingo)
 * At this point, there are two files in the folder:
-c:\temp\duolingo\decks.csv
-c:\temp\duolingo\Get-Deck.ps1
+
+`c:\temp\duolingo\decks.csv`
+
+`c:\temp\duolingo\Get-Deck.ps1`
+
 * Run the script
-.\Get-Deck.ps1
+
+`.\Get-Deck.ps1`
 
 ## Remarks/Limitations
 * Supports up to to 3 Fronts and Backs
