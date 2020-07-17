@@ -10,6 +10,7 @@ You **SHOULD NOT** just download and run any script you find on the Internet, wi
 ## Instruction
 * Follow Duolingo's instruction to obtain your personal data, which turns out to be a single 'duolingo.zip'.
 * Unzip the file to find the 'decks.csv' file, save it to your preferred folder, e.g. c:\temp\duolingo
+* Go to this link to find the script [Get-Deck.ps1](https://github.com/tobykwan/tinycardsextractor/blob/master/Get-Deck.ps1)
 * Save the Powershell script Get-Deck.ps1 to the same folder above
 * Open PowerShell (Press the 'Windows' key, type PowerShell, <Enter>)
 * Go to the above folder (# cd c:\temp\duolingo)
@@ -22,6 +23,16 @@ You **SHOULD NOT** just download and run any script you find on the Internet, wi
 * Run the script
 
 `.\Get-Deck.ps1`
+
+* Result (for me)
+`Abstract Nouns.csv`
+`Adjectifs Pour Les Objets.csv`
+`All About Animals.csv`
+`Conjonction Française 1.csv`
+`Conjonction Française 2.csv`
+`decks.csv`
+`English Expressions and Idioms.csv`
+`French subjective verbs.csv`
 
 ## Remarks/Limitations
 * Supports up to to 3 Fronts and Backs
